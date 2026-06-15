@@ -27,18 +27,33 @@ class Homepage extends StatelessWidget {
             ),
             ListTile(
               hoverColor: const Color.fromARGB(255, 83, 170, 241),
-              title: const Text(
-              "Item 1",
-                         ),
+              title: const Text("Item 1"),
               onTap: () {
                 // Handle item 1 tap
               },
             ),
             ListTile(
-              hoverColor: const Color.fromARGB(255, 83, 170, 241), // 👈 Hover color for item 2
+              hoverColor: const Color.fromARGB(
+                255,
+                83,
+                170,
+                241,
+              ), // 👈 Hover color for item 2
               title: const Text("Item 2"),
               onTap: () {
                 // Handle item 2 tap
+              },
+            ),
+            ListTile(
+              hoverColor: const Color.fromARGB(
+                255,
+                83,
+                170,
+                241,
+              ), // 👈 Hover color for item 3
+              title: const Text("Item 3"),
+              onTap: () {
+                // Handle item 3 tap
               },
             ),
           ],
